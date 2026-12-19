@@ -368,8 +368,6 @@ void app_main(void)
         ESP_LOGI("MAIN", "Room %d: %s, %s, %s", i, house_status->rooms[i].room_name, house_status->rooms[i].room_id, house_status->rooms[i].grouped_light_id);
     }
 
-    ESP_LOGI("MAIN", "We are at the end...");
-
     if (hue_bridge_ip_set)
     {
         // TODO: should this have a semaphore around it also?
